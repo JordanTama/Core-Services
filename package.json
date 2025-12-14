@@ -1,0 +1,8 @@
+{
+  "name": "com.jordantama.core-services",
+  "version": "0.0.1",
+  "displayName": "Core Services",
+  "description": "General services that can be used across Unity Projects.",
+  "unity": "6000.0",
+  "unityRelease": "32f1"
+}
